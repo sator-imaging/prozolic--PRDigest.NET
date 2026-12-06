@@ -1,4 +1,4 @@
-﻿using Anthropic;
+using Anthropic;
 using Anthropic.Exceptions;
 using Anthropic.Models.Messages;
 using Octokit;

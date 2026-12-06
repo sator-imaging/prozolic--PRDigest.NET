@@ -1,4 +1,4 @@
-﻿using Markdig.Syntax;
+using Markdig.Syntax;
 using Markdig.Syntax.Inlines;
 using System.Runtime.InteropServices;
 
